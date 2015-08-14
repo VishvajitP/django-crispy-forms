@@ -27,3 +27,5 @@ _build
 
 # OSX
 *.DS_Store
+config.bat
+node_modules
